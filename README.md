@@ -13,6 +13,10 @@ with buttons.
 Replace the main CPU with an ESP32 to be able to control input matrix, volume and
 settings for all 16 channels.
 
+### [BeerTemp](https://github.com/joakimrydh/BeerTemp)
+
+Beer brewing temperature controller and timer.
+
 ### [Assistance alarm](https://github.com/joakimrydh/assistance_alarm)
 
 Small 2way "come help with the baby"-button with LED indicator.
