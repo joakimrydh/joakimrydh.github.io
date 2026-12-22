@@ -28,4 +28,4 @@ A small Christmas light controller for setting the Christmas spirit level at you
 
 ### [Fork of tmux-resurrect](https://github.com/joakimrydh/tmux-resurrect)
 
-Adds per pane history save/restore.
+Adds per pane history save/restore to the already great plugin.
