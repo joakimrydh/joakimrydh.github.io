@@ -13,6 +13,10 @@ with buttons.
 Replace the main CPU with an ESP32 to be able to control input matrix, volume and
 settings for all 16 channels.
 
+### [Halloween](https://github.com/joakimrydh/Halloween)
+
+Distributed Halloween nodes with misc use cases
+
 ### [BeerTemp](https://github.com/joakimrydh/BeerTemp)
 
 Beer brewing temperature controller and timer.
